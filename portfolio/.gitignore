@@ -1,0 +1,4 @@
+node_modules
+*.log
+!Asset/dist/
+!Asset/dist/**

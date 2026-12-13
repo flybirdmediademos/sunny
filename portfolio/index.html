@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en" data-motion="on">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SUNNY® — Creative Technologist, Video Editor &amp; Motion Designer</title>
+    <meta
+      name="description"
+      content="Portfolio of Nerella Ramakrishna Sunny — transforming raw footage, design systems and data into cinematic digital experiences."
+    />
+    <meta name="theme-color" content="#0e0b12" />
+    <link rel="icon" type="image/svg+xml" href="./Asset/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,400..900;1,62..125,400..800&family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem("sunny-motion");
+          var reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+          document.documentElement.setAttribute("data-motion", saved === "off" || (!saved && reduced) ? "off" : "on");
+        } catch (e) {
+          document.documentElement.setAttribute("data-motion", "on");
+        }
+      })();
+    </script>
+    <link rel="stylesheet" href="./Asset/dist/app.css" />
+    <script src="./Asset/dist/app.js" defer></script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>
+      <main style="max-width: 720px; margin: 4rem auto; padding: 1.5rem; font-family: sans-serif; color: #f7f1ea; background: #16121b; border: 1px solid #2a2431; border-radius: 22px;">
+        <h1 style="margin-top: 0;">Nerella Ramakrishna Sunny (SUNNY®)</h1>
+        <p>Creative Technologist · Video Editor · Motion Graphics Designer — Based in India.</p>
+        <p>I engineer systems. I design experiences. Every scroll. A different feeling.</p>
+        <p>Phone / WhatsApp: <a href="tel:+916309424036" style="color: #ff7a59;">+91 63094 24036</a></p>
+      </main>
+    </noscript>
+  </body>
+</html>
