@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340">
+  <defs>
+    <linearGradient id="motionBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#191323" />
+      <stop offset="100%" stop-color="#0e0b12" />
+    </linearGradient>
+    <linearGradient id="curveGrad" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ff7a59" />
+      <stop offset="100%" stop-color="#b9a3ff" />
+    </linearGradient>
+  </defs>
+  <rect width="640" height="340" rx="18" fill="url(#motionBg)" />
+  <rect x="28" y="34" width="584" height="272" rx="14" fill="#120e18" stroke="#2a2431" />
+  <g stroke="#2a2431" stroke-dasharray="4 6">
+    <line x1="80" y1="80" x2="560" y2="80" />
+    <line x1="80" y1="140" x2="560" y2="140" />
+    <line x1="80" y1="200" x2="560" y2="200" />
+    <line x1="80" y1="260" x2="560" y2="260" />
+  </g>
+  <path d="M90 250 C 210 250, 220 92, 340 92 C 440 92, 460 170, 550 100" fill="none" stroke="url(#curveGrad)" stroke-width="4" />
+  <line x1="90" y1="250" x2="210" y2="250" stroke="#ffb38a" stroke-width="1.5" />
+  <line x1="340" y1="92" x2="220" y2="92" stroke="#b9a3ff" stroke-width="1.5" />
+  <circle cx="90" cy="250" r="7" fill="#ff7a59" />
+  <circle cx="210" cy="250" r="5" fill="#ffb38a" />
+  <circle cx="220" cy="92" r="5" fill="#b9a3ff" />
+  <circle cx="340" cy="92" r="7" fill="#f7f1ea" />
+  <circle cx="550" cy="100" r="7" fill="#d7ff3a" />
+  <text x="48" y="64" fill="#a59eae" font-family="monospace" font-size="12" letter-spacing="2">BEZIER EASE // [0.22, 1, 0.36, 1]</text>
+</svg>

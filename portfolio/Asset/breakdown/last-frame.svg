@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  <defs>
+    <linearGradient id="gradeBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1d111a" />
+      <stop offset="50%" stop-color="#0e0b12" />
+      <stop offset="100%" stop-color="#1a1228" />
+    </linearGradient>
+    <radialGradient id="coralRim" cx="28%" cy="38%" r="44%">
+      <stop offset="0%" stop-color="#ff7a59" stop-opacity="0.72" />
+      <stop offset="55%" stop-color="#ffb38a" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#0e0b12" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="lilacRim" cx="74%" cy="36%" r="44%">
+      <stop offset="0%" stop-color="#b9a3ff" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#0e0b12" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="rimStroke" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff7a59" />
+      <stop offset="50%" stop-color="#ffb38a" />
+      <stop offset="100%" stop-color="#b9a3ff" />
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#gradeBg)" />
+  <rect width="1280" height="720" fill="url(#coralRim)" />
+  <rect width="1280" height="720" fill="url(#lilacRim)" />
+  <g stroke="#f7f1ea" stroke-opacity="0.16" fill="none">
+    <rect x="64" y="64" width="1152" height="592" />
+    <line x1="640" y1="64" x2="640" y2="656" stroke-dasharray="6 8" />
+    <line x1="64" y1="360" x2="1216" y2="360" stroke-dasharray="6 8" />
+  </g>
+  <circle cx="640" cy="272" r="92" fill="url(#rimStroke)" fill-opacity="0.28" stroke="url(#rimStroke)" stroke-width="3" />
+  <path d="M474 656 C 482 478 552 394 640 394 C 728 394 798 478 806 656 Z" fill="url(#rimStroke)" fill-opacity="0.22" stroke="url(#rimStroke)" stroke-width="3" />
+  <g font-family="monospace" font-size="18" fill="#ffb38a">
+    <text x="92" y="108">LAST FRAME // FINISHED GRADE</text>
+    <text x="92" y="624" fill="#b9a3ff">CORAL + LILAC SPLIT TONE · DELIVERED</text>
+  </g>
+</svg>

@@ -1,0 +1,32 @@
+[
+  {
+    "file": "./Asset/tools/premiere.svg",
+    "name": "Adobe Premiere Pro",
+    "code": "Pr",
+    "note": "Video editing & storytelling"
+  },
+  {
+    "file": "./Asset/tools/after-effects.svg",
+    "name": "Adobe After Effects",
+    "code": "Ae",
+    "note": "Motion design & visual effects"
+  },
+  {
+    "file": "./Asset/tools/davinci-resolve.svg",
+    "name": "DaVinci Resolve Studio",
+    "code": "D",
+    "note": "Color grading & finishing"
+  },
+  {
+    "file": "./Asset/tools/photoshop.svg",
+    "name": "Adobe Photoshop",
+    "code": "Ps",
+    "note": "Image craft & compositing"
+  },
+  {
+    "file": "./Asset/tools/audition.svg",
+    "name": "Adobe Audition",
+    "code": "Au",
+    "note": "Audio cleanup & sound"
+  }
+]

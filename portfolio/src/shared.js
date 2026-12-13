@@ -14,8 +14,10 @@ export const SITE_OWNER = {
   phoneDisplay: "+91 63094 24036",
   phoneHref: "tel:+916309424036",
   whatsappHref: "https://wa.me/916309424036",
-  portraitSrc: null,
-  portraitAlt: "Studio portrait of Nerella Ramakrishna Sunny",
+  portraitSrc: "./Asset/portrait.jpg",
+  portraitWidth: 683,
+  portraitHeight: 1024,
+  portraitAlt: "Sunny standing on a beach at sunset",
   roles: ["Video Editor", "Motion Designer", "Web & Data Builder"],
   disciplines: [
     "Video Editing",

@@ -1,0 +1,50 @@
+[
+  {
+    "id": "widescreen-cut",
+    "type": "video",
+    "title": "Widescreen cut",
+    "description": "Original 16:9 cinematic cut (30 sec). Shaped through considered pacing, clean transitions, and warm-to-cool color contrast.",
+    "media": "./Asset/videos/IMG_9745.MP4",
+    "driveId": "1SygcwhQL68gBLaUenrK0k8a9OOVfgX6y",
+    "originalUrl": "https://drive.google.com/file/d/1SygcwhQL68gBLaUenrK0k8a9OOVfgX6y/view",
+    "role": "Video Editor · Colorist",
+    "year": "2026",
+    "category": "Cinematic edits",
+    "format": "16:9",
+    "duration": "30 sec",
+    "image": null,
+    "featured": true
+  },
+  {
+    "id": "vertical-reel-01",
+    "type": "video",
+    "title": "Vertical reel · 01",
+    "description": "Original 9:16 vertical reel (37 sec). Built for rhythmic momentum, crisp motion beats, and mobile-first storytelling.",
+    "media": "./Asset/videos/IMG_9744.MP4",
+    "driveId": "1zi59W-Tnqamz_qi9L_UD3ua6TACEjKiR",
+    "originalUrl": "https://drive.google.com/file/d/1zi59W-Tnqamz_qi9L_UD3ua6TACEjKiR/view",
+    "role": "Video Editor · Motion Designer",
+    "year": "2026",
+    "category": "Social reels",
+    "format": "9:16",
+    "duration": "37 sec",
+    "image": null,
+    "featured": true
+  },
+  {
+    "id": "vertical-reel-02",
+    "type": "video",
+    "title": "Vertical reel · 02",
+    "description": "Original 9:16 vertical reel (22 sec). Tight, high-retention edit pairing sound timing with visual cadence.",
+    "media": "./Asset/videos/IMG_9743.MP4",
+    "driveId": "1v2kqjzeD9FW9gBKQ4OaWgqpS9TOGrYoT",
+    "originalUrl": "https://drive.google.com/file/d/1v2kqjzeD9FW9gBKQ4OaWgqpS9TOGrYoT/view",
+    "role": "Video Editor · Motion Designer",
+    "year": "2026",
+    "category": "Social reels",
+    "format": "9:16",
+    "duration": "22 sec",
+    "image": null,
+    "featured": true
+  }
+]

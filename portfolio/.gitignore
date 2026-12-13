@@ -2,3 +2,4 @@ node_modules
 *.log
 !Asset/dist/
 !Asset/dist/**
+Asset/videos/IMG_9744.MP4
