@@ -12,7 +12,9 @@
     "category": "Cinematic edits",
     "format": "16:9",
     "duration": "30 sec",
-    "image": null,
+    "image": "./Asset/covers/widescreen-cut.jpg",
+    "imageWidth": 1920,
+    "imageHeight": 1080,
     "featured": true
   },
   {
@@ -28,7 +30,9 @@
     "category": "Social reels",
     "format": "9:16",
     "duration": "37 sec",
-    "image": null,
+    "image": "./Asset/covers/vertical-reel-01.jpg",
+    "imageWidth": 1080,
+    "imageHeight": 1920,
     "featured": true
   },
   {
@@ -44,7 +48,9 @@
     "category": "Social reels",
     "format": "9:16",
     "duration": "22 sec",
-    "image": null,
+    "image": "./Asset/covers/vertical-reel-02.jpg",
+    "imageWidth": 1080,
+    "imageHeight": 1920,
     "featured": true
   }
 ]

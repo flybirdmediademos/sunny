@@ -679,6 +679,7 @@ function WorkCard({ project, index, onOpen }) {
                   <video
                     ref={videoRef}
                     src={project.media}
+                    poster={project.image || undefined}
                     muted
                     loop
                     playsInline
@@ -702,15 +703,31 @@ function WorkCard({ project, index, onOpen }) {
                   </div>
                 </div>
               ) : project.image && !imgFailed ? (
-                <img
-                  src={project.image}
-                  alt={project.title}
-                  width={800}
-                  height={550}
-                  loading="lazy"
-                  className="work-card-img"
-                  onError={() => setImgFailed(true)}
-                />
+                <div className="work-card-video-wrap">
+                  <img
+                    src={project.image}
+                    alt={project.title}
+                    width={project.imageWidth || 800}
+                    height={project.imageHeight || 550}
+                    loading="lazy"
+                    className="work-card-img"
+                    onError={() => setImgFailed(true)}
+                  />
+                  <div className="work-card-video-overlay">
+                    <div className="work-card-poster-top">
+                      <span />
+                      <span className="work-poster-format">
+                        {project.format ? `${project.format} · ${project.duration || ""}` : project.year}
+                      </span>
+                    </div>
+                    <div className="work-poster-bottom">
+                      <span>{project.category}</span>
+                      <span className="work-play-pill" aria-hidden="true">
+                        <Play size={14} fill="currentColor" />
+                      </span>
+                    </div>
+                  </div>
+                </div>
               ) : (
                 <div className={`work-card-poster${isVertical ? " work-card-poster--vertical" : ""}`}>
                   <div className="work-card-poster-top">
