@@ -594,6 +594,10 @@ function Ticker() {
   );
 }
 
+const IS_LOCAL_HOST =
+  typeof window !== "undefined" &&
+  (window.location.hostname === "127.0.0.1" || window.location.hostname === "localhost");
+
 function WorkCard({ project, index, onOpen }) {
   const { canAnimate } = useMotion();
   const [imgFailed, setImgFailed] = useState(false);
@@ -605,7 +609,7 @@ function WorkCard({ project, index, onOpen }) {
   const typeInfo = TYPE_META[project.type] || TYPE_META.image;
   const TypeIcon = typeInfo.icon;
   const isVertical = project.format === "9:16";
-  const isLocalVideo = project.type === "video" && Boolean(project.media) && !videoFailed;
+  const isLocalVideo = IS_LOCAL_HOST && project.type === "video" && Boolean(project.media) && !videoFailed;
 
   const handlePointerMove = (event) => {
     if (!canAnimate || !cardRef.current) return;
@@ -1071,7 +1075,8 @@ function WorkDialog({ project, openerRef, onClose }) {
   const [renderIndex, setRenderIndex] = useState(0);
   const [renderMode, setRenderMode] = useState("final");
 
-  const useDriveFallback = project?.type === "video" && stillFailed && Boolean(project?.driveId);
+  const useDriveFallback =
+    project?.type === "video" && Boolean(project?.driveId) && (!IS_LOCAL_HOST || stillFailed);
   const isEmbed = project?.type === "youtube" || project?.type === "drive" || useDriveFallback;
 
   useEffect(() => {

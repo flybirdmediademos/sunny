@@ -1,0 +1,7 @@
+Asset/videos/
+node_modules/
+scripts/
+src/
+.gitignore
+package.json
+package-lock.json

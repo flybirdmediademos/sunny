@@ -1,0 +1,14 @@
+{
+  "name": "sunny",
+  "compatibility_date": "2026-12-14",
+  "observability": {
+    "enabled": true,
+    "traces": {
+      "enabled": true
+    }
+  },
+  "assets": {
+    "directory": "./portfolio",
+    "not_found_handling": "single-page-application"
+  }
+}
